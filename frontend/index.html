@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIND News Recommender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📰 MIND News Recommender</h1>
+            <p>Microsoft News Dataset Demo</p>
+        </header>
+
+        <main>
+            <section class="news-feed">
+                <h2>Latest News</h2>
+                <div id="news-list" class="grid-container"></div>
+            </section>
+
+            <section id="details-panel" class="details-panel hidden">
+                <button onclick="closeDetails()" class="back-btn">❌ Close</button>
+                
+                <div id="news-content"></div>
+                
+                <div class="recommendations-box">
+                    <h3>People also read...</h3>
+                    <div id="rec-list"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
